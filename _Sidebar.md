@@ -3,7 +3,8 @@
 * [[Home|Home]]
 * [Downloads](https://github.com/cbcraft/cbcraft/releases)
 
-## Blocos & Itens - Português
+## Português
+### Blocos & Itens
 
 **Blocos**
 
