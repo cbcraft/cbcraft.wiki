@@ -1,7 +1,7 @@
 Este item tem como função ajudar a construir o código.
 
 **Funções**
-* Partir o [Robô](https://github.com/cbcraft/cbcraft/wiki/Robô) (*Clicar com o lado direito do rato no [Robô](https://github.com/cbcraft/cbcraft/wiki/Robô)*)
+* Partir o [[Robô|Robô]] (*Clicar com o lado direito do rato no [[Robô|Robô]]*)
 
 * Mudar os Parâmetros dos Blocos de Código (*Clicar com o lado direito do rato nos Blocos de Código*)
 
