@@ -1,1 +1,1 @@
-Este bloco é responsável por executar o código montado com os blocos de código.
+Este bloco é responsável por executar o código construído com os blocos de código.
