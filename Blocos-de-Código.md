@@ -14,4 +14,4 @@ O conjunto de vários blocos de código representa um código.
    * Código pronto a ser executado.
 
 * Verde
-   * Código a ser executado.
+   * Código em execução.
