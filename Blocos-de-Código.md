@@ -1,4 +1,4 @@
-Cada bloco de código representa um comando que será executado pelo [Robô](https://github.com/cbcraft/cbcraft/wiki/Robô).
+Cada bloco de código representa um comando que será executado pelo [[Robô|Robô]].
 
 O conjunto de vários blocos de código representa um código.
 
