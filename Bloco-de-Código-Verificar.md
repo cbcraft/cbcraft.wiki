@@ -2,6 +2,10 @@
 
 Este bloco de código é responsável por verificar uma determinada situação e dependendo do resultado desta verificação executar o segmento de código correto.
 
+O bloco de código Check tem de estar sempre no início da verificação.
+
+O bloco de código Check End tem de estar sempre no fim da verificação.
+
 ### Parâmetros
 **Verificação**
 * Bloco (*Verifica a existência de um bloco numa determinada direção*)
