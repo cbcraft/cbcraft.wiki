@@ -9,7 +9,7 @@ O bloco de código Check End tem de estar sempre no fim da verificação.
 ### Parâmetros
 **Verificação** (*Verificar [Chave Inglesa](https://github.com/cbcraft/cbcraft/wiki/Chave-Inglesa) para mais informação*)
 * Bloco (*Verifica a existência de um bloco numa determinada direção*)
-* Ar (*Verifica se não existe nenhum bloco numa determinada direção*)
+* Ar (*Verifica a não existência de um bloco numa determinada direção*)
 
 ### Sub Parâmetros
 **Direção** (*Verificar [Chave Inglesa](https://github.com/cbcraft/cbcraft/wiki/Chave-Inglesa) para mais informação*)
