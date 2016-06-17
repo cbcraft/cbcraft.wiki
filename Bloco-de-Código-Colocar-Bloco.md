@@ -8,4 +8,4 @@ Este bloco de código é responsável por fazer o [Robô](https://github.com/cbc
 * Cima
 * Baixo
 
-**Bloco**
+**Bloco** (*Clicar com o lado direito do rato no [Bloco de Código Colocar Bloco](https://github.com/cbcraft/cbcraft/wiki/Bloco-de-Código-Colocar-Bloco) segurando o bloco pretendido*)
