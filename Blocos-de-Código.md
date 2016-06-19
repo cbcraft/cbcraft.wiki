@@ -3,6 +3,8 @@ Cada bloco de código representa um comando que será executado pelo [[Robô|Rob
 O conjunto de vários blocos de código representa um código.
 
 ### Estado do Código
+![](http://i.imgur.com/8FcZVTp.png)
+
 * Branco
    * Código incompleto, incapaz de ser executado.
 
