@@ -1,3 +1,5 @@
+![](http://i.imgur.com/HXFdscj.png)
+
 Este item tem como função ajudar a construir o código.
 
 **Funções**
