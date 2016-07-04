@@ -15,6 +15,6 @@
 * [[Loop|Code-Block-Loop]]
 * [[End|Code-Block-End]]
 
-**Itens**
+**Items**
 * [[Remote Control|Remote-Control]]
 * [[Wrench|Wrench]]
