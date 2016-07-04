@@ -21,7 +21,7 @@
 * [[Loop|Code-Block-Loop]]
 * [[End|Code-Block-End]]
 
-**Itens**
+**Items**
 * [[Remote Control|Remote-Control]]
 * [[Wrench|Wrench]]
 
@@ -43,6 +43,6 @@
 * [[Ciclo|Bloco-de-Código-Ciclo]]
 * [[Fim|Bloco-de-Código-Fim]]
 
-**Items**
+**Itens**
 * [[Controle Remoto|Controle-Remoto]]
 * [[Chave Inglesa|Chave-Inglesa]]
