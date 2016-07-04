@@ -43,6 +43,6 @@
 * [[Ciclo|Bloco-de-Código-Ciclo]]
 * [[Fim|Bloco-de-Código-Fim]]
 
-**Itens**
+**Items**
 * [[Controle Remoto|Controle-Remoto]]
 * [[Chave Inglesa|Chave-Inglesa]]
