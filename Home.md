@@ -3,5 +3,5 @@
 Welcome to the CBCraft User Guide!
 
 **This guide is available on the following languages**
-* English (*Comming Soon*)
+* [[English|Menu-English]]
 * [[Português|Menu-Português]]
